@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Caos College Vibes 2025</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f001a;
+  background-image: 
+    radial-gradient(circle at 25% 15%, #ff00aa22 0%, transparent 20%),
+    radial-gradient(circle at 75% 80%, #00ffff22 0%, transparent 25%);
+  font-family: "Comic Sans MS", "Chalkboard SE", cursive, sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.container {
+  position: relative;
+  min-height: 300vh;
+  padding: 40px 20px;
+}
+
+/* GIFS */
+.gif-box {
+  position: absolute;
+  width: clamp(160px, 30vw, 320px);
+  transform: rotate(var(--rot));
+  filter: drop-shadow(0 0 8px #ff00aa88);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.gif-box img {
+  width: 100%;
+  border: 8px solid #fff;
+  border-image: linear-gradient(45deg, #ff00aa, #00ffff, #ff00aa) 1;
+}
+
+.caption {
+  background: rgba(0,0,0,0.65);
+  padding: 6px 10px;
+  font-size: clamp(14px, 4vw, 20px);
+  text-align: center;
+  margin-top: -6px;
+  border-radius: 0 0 12px 12px;
+}
+
+/* POSICIONES DESKTOP (caos) */
+.g1 { --rot:-14deg; top:8%; left:6%; }
+.g2 { --rot:22deg; top:15%; left:68%; }
+.g3 { --rot:-8deg; top:28%; left:12%; }
+.g4 { --rot:35deg; top:42%; left:55%; }
+.g5 { --rot:-25deg; top:65%; left:4%; }
+.g6 { --rot:18deg; top:78%; left:72%; }
+.g7 { --rot:-32deg; top:105%; left:18%; }
+.g8 { --rot:12deg; top:118%; left:65%; }
+.g9 { --rot:28deg; top:145%; left:8%; }
+.g10{ --rot:-18deg; top:162%; left:78%; }
+
+/* TEXTO FINAL */
+.footer-text {
+  width: 100%;
+  margin-top: 200px;
+  text-align: center;
+  font-size: clamp(14px, 4vw, 22px);
+  opacity: 0.85;
+  padding-bottom: 40px;
+}
+
+/* ========================= */
+/* 📱 MODO CELULAR */
+/* ========================= */
+@media (max-width: 768px) {
+
+  .container {
+    min-height: auto;
+  }
+
+  .gif-box {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: rotate(var(--rot));
+    margin: 60px auto;
+    width: 80%;
+    max-width: 320px;
+  }
+
+  /* evita hover raro en móvil */
+  .gif-box:hover {
+    transform: rotate(var(--rot));
+    filter: drop-shadow(0 0 12px #00ffffaa);
+  }
+
+  .footer-text {
+    margin-top: 100px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<!-- TODO TU HTML DE GIFS TAL CUAL -->
+<!-- NO TOQUÉ NADA AQUÍ -->
+
+<div class="gif-box g1" data-sound="audios/yoshi.mp3">
+    <img src="gifs/53ba77d694052755f7ddaf12d35d043d.gif" alt="gato riendo">
+    <div class="caption">⠀(ˆ𐃷ˆ)</div>
+</div>
+
+<div class="gif-box g3" data-sound="audios/A seal smacking its belly (mp3cut.net).mp3">
+    <img src="gifs/807b5c4b02e765bb4930b7c66662ef4b.gif" alt="gato riendo">
+    <div class="caption">⠀ฅ^>⩊<^ ฅ</div>
+</div>
+
+<div class="gif-box g4" data-sound="audios/ADRIANA SALTEEE! REMIX - Aimep3 (Official Music Video) (mp3cut.net).mp3">
+    <img src="gifs/4204771e1c54c2b9afa36f668261e7bd.gif" alt="gato riendo">
+    <div class="caption">ADRIANA SALTEEE🗣️</div>
+</div>
+
+<div class="gif-box g5" data-sound="audios/Waiting sound effect (mp3cut.net).mp3">
+    <img src="gifs/seal-waiting.gif" alt="gato riendo">
+    <div class="caption">ʸᵒ ᵉˢᵖᵉʳᵃⁿᵈᵒ ᵖᵃʳᵃ ᵛᵒˡᵛᵉʳ ᵃ ʰᵃᵇˡᵃʳ ᶜᵒⁿᵗᶦᵍᵒ ᵃᵖᵉⁿᵃˢ ᵗᵉʳᵐᶦⁿᵃᵐᵒˢ ˡᵃ ˡˡᵃᵐᵃᵈᵃ</div>
+</div>
+
+<div class="gif-box g6" data-sound="audios/popipopipopopipo.mp3">
+    <img src="gifs/seal-fat.gif" alt="gato riendo">
+    <div class="caption">⠀(:3 っ)っ</div>
+</div>
+
+<div class="gif-box g7" data-sound="audios/cat kissing camera.mp3">
+    <img src="gifs/cat-kiss.gif" alt="gato riendo">
+    <div class="caption">⠀/ᐠ > ˕ <マ ₊˚⊹♡</div>
+</div>
+
+<div class="gif-box g8" data-sound="audios/HAPPY HAPPY HAPPY  TikTok sound effect.mp3">
+    <img src="gifs/e89ksw3oklu81.gif" alt="gato riendo">
+    <div class="caption">ʸᵒ ᶜᵃᵈᵃ ᑫᵘᵉ ʰᵃᵇˡᵃᵐᵒˢ ( ˶ˆᗜˆ˵ )</div>
+</div>
+
+<div class="gif-box g9" data-sound="audios/Jiafei - Ye Hua Xiang (Official Video) (mp3cut.net).mp3">
+    <img src="gifs/cat-space.gif" alt="gato riendo">
+    <div class="caption">ᵖᵒᵗᵃˣᶦᵉ ᵈᵉ ᶜᵒʳᵃᶻᵒ́ⁿ 💅👄💅</div>
+</div>
+
+<div class="gif-box g10" data-sound="audios/Prince Royce - Darte Un Beso (versión potaxie ).mp3">
+    <img src="gifs/1ca5ba6ee4774c4a595b2a853333339bc7c8e3.gif" alt="gato riendo">
+    <div class="caption">⠀⠀(~˘▾˘)~</div>
+</div>
+
+<div class="gif-box g2" data-sound="audios/[EFECTO DE SONIDO] Cartoon CORRER  Sonido corriendo dibujos animados (mp3cut.net).mp3">
+    <img src="gifs/1ca5ba6ee4774c4a595b2a859bc7c8e3.gif" alt="gato riendo">
+    <div class="caption">⠀⠀⸜(｡˃ ᵕ ˂ )⸝♡</div>
+</div>
+<div class="footer-text">
+✧ Como me siento hablando contigo hermoso 🗣️🙏 ✧<br>
+˚ʚ♡ɞ˚˚ʚ♡ɞ˚˚ʚ♡ɞ˚
+</div>
+
+<script>
+document.querySelectorAll('.gif-box').forEach(box => {
+  box.addEventListener('click', () => {
+    const audio = new Audio(box.dataset.sound);
+    audio.volume = 0.7;
+    audio.play();
+  });
+});
+</script>
+
+</div>
+</body>
+</html>
